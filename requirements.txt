@@ -1,0 +1,26 @@
+langgraph 
+langchain
+langchain-openai
+langchain-groq
+langchain-community
+langchain-tavily
+psycopg[binary]
+psycopg_pool
+python-dotenv
+tavily-python
+streamlit
+
+
+
+#langgraph	Build AI agent workflows
+#langchain	Work with LLM applications
+#langchain-openai	OpenAI model integration
+#langchain-groq	Groq model integration
+#langchain-community	Community integrations
+#langchain-tavily	Tavily search integration
+#psycopg[binary]	Connect Python to PostgreSQL
+#psycopg_pool	Manage database connections
+#python-dotenv	Load API keys from .env
+#tavily-python	Tavily web search
+#requests	Send HTTP requests
+#streamlit	Build web applications
